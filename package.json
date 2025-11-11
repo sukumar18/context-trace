@@ -1,0 +1,36 @@
+{
+  "name": "context-trace",
+  "version": "1.0.0",
+  "description": "Automatic Function Call History Tracker for Debugging",
+  "main": "src/index.js",
+  "type": "module",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "bin": {
+    "context-trace": "./src/cli.js"
+  },
+  "scripts": {
+    "trace": "node src/cli.js"
+  },
+  "keywords": [
+    "debugging",
+    "tracing",
+    "function-calls",
+    "call-history",
+    "debug-tool",
+    "proxy",
+    "performance",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "treeify": "^1.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

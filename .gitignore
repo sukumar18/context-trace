@@ -1,0 +1,12 @@
+node_modules/
+*.log
+*.json
+!package.json
+!package-lock.json
+.DS_Store
+trace.json
+*.tmp
+dist/
+build/
+coverage/
+
